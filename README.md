@@ -1,5 +1,7 @@
 # Personalization & Discovery
 
+## Learning someone without defining them
+
 **Profile Formation · Evolving Intent · Recommendations · ML & AI Product Decisions**
 
 Personalization isn't a static profile or a list of things someone likes. It's an ongoing product decision about what evidence means, what the system can reasonably infer from it, and how those inferences should change the experience.
